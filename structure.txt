@@ -1,0 +1,58 @@
+ai-product-manager/
+│
+├── client/                     # React Admin Panel (Frontend)
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       │   ├── editor/
+│       │   │   ├── RichTextEditor.jsx
+│       │   │   ├── Toolbar.jsx
+│       │   │   └── editor.css
+│       │   │
+│       │   ├── products/
+│       │   │   ├── ProductForm.jsx
+│       │   │   ├── AIDetailsList.jsx
+│       │   │   └── ProductPreview.jsx
+│       │   │
+│       │   └── common/
+│       │       └── Button.jsx
+│       │
+│       ├── pages/
+│       │   ├── Dashboard.jsx
+│       │   ├── CreateProduct.jsx
+│       │   └── Policies.jsx
+│       │
+│       ├── services/
+│       │   └── api.js
+│       │
+│       ├── App.jsx
+│       └── main.jsx
+│
+├── server/                     # Backend (Node + Express)
+│   ├── config/
+│   │   ├── db.js
+│   │   └── ai.js
+│   │
+│   ├── controllers/
+│   │   ├── productController.js
+│   │   ├── aiController.js
+│   │   └── policyController.js
+│   │
+│   ├── models/
+│   │   ├── Product.js
+│   │   └── Policy.js
+│   │
+│   ├── routes/
+│   │   ├── productRoutes.js
+│   │   ├── aiRoutes.js
+│   │   └── policyRoutes.js
+│   │
+│   ├── middleware/
+│   │   └── errorHandler.js
+│   │
+│   ├── server.js
+│   └── package.json
+│
+├── .env
+├── README.md
+└── package.json               # Root (optional concurrently)
